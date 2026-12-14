@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "benchmarkSetId": "known-ai-vs-solid-oss",
   "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-  "generatedAt": "2026-12-07T12:04:57.156Z",
+  "generatedAt": "2026-12-14T12:05:55.312Z",
   "baseline": {
     "snapshotPath": "benchmarks/results/known-ai-vs-solid-oss.json",
     "generatedAt": "2026-04-26T18:00:48.544Z",
@@ -20,7 +20,7 @@
   "analyzers": [
     {
       "version": "0.4.0",
-      "commit": "4bb283c538f403370363fcf67ae038a7322c52c3",
+      "commit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
       "repoCount": 18
     }
   ],
@@ -28,24 +28,24 @@
     "explicit-ai": {
       "repoCount": 9,
       "medians": {
-        "scorePerFile": 1.2166487742036236,
-        "scorePerKloc": 10.989764245478934,
-        "scorePerFunction": 0.24249016449925098,
-        "findingsPerFile": 0.3275449108671651,
-        "findingsPerKloc": 2.8192159234036867,
-        "findingsPerFunction": 0.06808860393784011
+        "scorePerFile": 1.2681336311406284,
+        "scorePerKloc": 11.038094933380751,
+        "scorePerFunction": 0.24371999122229543,
+        "findingsPerFile": 0.33005773042166436,
+        "findingsPerKloc": 2.8415370029184093,
+        "findingsPerFunction": 0.06754597025853488
       },
-      "blendedScoreMedian": 3.6279413741218667
+      "blendedScoreMedian": 3.654171985158871
     },
     "mature-oss": {
       "repoCount": 9,
       "medians": {
-        "scorePerFile": 0.19280660377358488,
+        "scorePerFile": 0.19139568345323735,
         "scorePerKloc": 2.5238534933825796,
         "scorePerFunction": 0.09761904761904763,
-        "findingsPerFile": 0.06869103773584906,
+        "findingsPerFile": 0.06848920863309353,
         "findingsPerKloc": 1.0714285714285714,
-        "findingsPerFunction": 0.03324991061851984
+        "findingsPerFunction": 0.033783783783783786
       },
       "blendedScoreMedian": 1
     }
@@ -55,9 +55,9 @@
       "id": "agent-ci",
       "repo": "redwoodjs/agent-ci",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -104,52 +104,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "agent-ci",
-        "repo": "redwoodjs/agent-ci",
-        "cohort": "explicit-ai",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "c8597bb695a4cab84002f5977dd22ec56156cbab",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 185,
-          "directoryCount": 44,
-          "findingCount": 74,
-          "repoScore": 246.2,
-          "physicalLineCount": 37027,
-          "logicalLineCount": 17771,
-          "functionCount": 703,
-          "normalized": {
-            "scorePerFile": 1.3308108108108108,
-            "scorePerKloc": 13.854031849642675,
-            "scorePerFunction": 0.3502133712660028,
-            "findingsPerFile": 0.4,
-            "findingsPerKloc": 4.164087558381633,
-            "findingsPerFunction": 0.10526315789473684
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 4.673522061511904,
-          "vsPinnedBaseline": 9.007308050090266
-        },
-        "ruleCounts": {
-          "defensive.empty-catch": 30,
-          "defensive.error-obscuring": 16,
-          "defensive.promise-default-fallbacks": 9,
-          "defensive.error-swallowing": 6,
-          "structure.pass-through-wrappers": 6,
-          "tests.duplicate-mock-setup": 4,
-          "defensive.stringified-unknown-errors": 2,
-          "api.generic-status-envelopes": 1
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "agent-ci",
@@ -179,6 +133,52 @@
         },
         "blended": {
           "vsCurrentCohort": 4.673522061511905,
+          "vsPinnedBaseline": 9.007308050090266
+        },
+        "ruleCounts": {
+          "defensive.empty-catch": 30,
+          "defensive.error-obscuring": 16,
+          "defensive.promise-default-fallbacks": 9,
+          "defensive.error-swallowing": 6,
+          "structure.pass-through-wrappers": 6,
+          "tests.duplicate-mock-setup": 4,
+          "defensive.stringified-unknown-errors": 2,
+          "api.generic-status-envelopes": 1
+        }
+      },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "agent-ci",
+        "repo": "redwoodjs/agent-ci",
+        "cohort": "explicit-ai",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "c8597bb695a4cab84002f5977dd22ec56156cbab",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 185,
+          "directoryCount": 44,
+          "findingCount": 74,
+          "repoScore": 246.2,
+          "physicalLineCount": 37027,
+          "logicalLineCount": 17771,
+          "functionCount": 703,
+          "normalized": {
+            "scorePerFile": 1.3308108108108108,
+            "scorePerKloc": 13.854031849642675,
+            "scorePerFunction": 0.3502133712660028,
+            "findingsPerFile": 0.4,
+            "findingsPerKloc": 4.164087558381633,
+            "findingsPerFunction": 0.10526315789473684
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 4.673522061511904,
           "vsPinnedBaseline": 9.007308050090266
         },
         "ruleCounts": {
@@ -503,10 +503,18 @@
           "blendedVsPinnedBaseline": 9.007308050090266,
           "repoScore": 246.2,
           "findingCount": 74
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 4.673522061511904,
+          "blendedVsPinnedBaseline": 9.007308050090266,
+          "repoScore": 246.2,
+          "findingCount": 74
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 0.9356898213718132,
+        "blendedVsCurrentCohort": 0.9356898213718123,
         "blendedVsPinnedBaseline": 5.104363186041609,
         "repoScore": 169.3142857142857,
         "findingCount": 50,
@@ -521,7 +529,7 @@
         "findingsPerFunction": -0.025171624713958812
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": 8.881784197001252e-16,
+        "blendedVsCurrentCohort": -8.881784197001252e-16,
         "blendedVsPinnedBaseline": 0,
         "repoScore": 0,
         "findingCount": 0,
@@ -540,9 +548,9 @@
       "id": "devworkbench",
       "repo": "jiayun/DevWorkbench",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -590,49 +598,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "devworkbench",
-        "repo": "jiayun/DevWorkbench",
-        "cohort": "explicit-ai",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "27f0d1a6d5dd851911d43a268d57ed39ccd3f81b",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 32,
-          "directoryCount": 7,
-          "findingCount": 15,
-          "repoScore": 40.300000000000004,
-          "physicalLineCount": 9408,
-          "logicalLineCount": 2986,
-          "functionCount": 147,
-          "normalized": {
-            "scorePerFile": 1.2593750000000001,
-            "scorePerKloc": 13.496316141995981,
-            "scorePerFunction": 0.2741496598639456,
-            "findingsPerFile": 0.46875,
-            "findingsPerKloc": 5.023442732752846,
-            "findingsPerFunction": 0.10204081632653061
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 4.6649088991950824,
-          "vsPinnedBaseline": 8.990707848946045
-        },
-        "ruleCounts": {
-          "defensive.error-swallowing": 10,
-          "defensive.stringified-unknown-errors": 2,
-          "defensive.empty-catch": 1,
-          "defensive.promise-default-fallbacks": 1,
-          "structure.pass-through-wrappers": 1
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "devworkbench",
@@ -672,9 +637,52 @@
           "structure.pass-through-wrappers": 1
         }
       },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "devworkbench",
+        "repo": "jiayun/DevWorkbench",
+        "cohort": "explicit-ai",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "27f0d1a6d5dd851911d43a268d57ed39ccd3f81b",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 32,
+          "directoryCount": 7,
+          "findingCount": 15,
+          "repoScore": 40.300000000000004,
+          "physicalLineCount": 9408,
+          "logicalLineCount": 2986,
+          "functionCount": 147,
+          "normalized": {
+            "scorePerFile": 1.2593750000000001,
+            "scorePerKloc": 13.496316141995981,
+            "scorePerFunction": 0.2741496598639456,
+            "findingsPerFile": 0.46875,
+            "findingsPerKloc": 5.023442732752846,
+            "findingsPerFunction": 0.10204081632653061
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 4.664908899195081,
+          "vsPinnedBaseline": 8.990707848946045
+        },
+        "ruleCounts": {
+          "defensive.error-swallowing": 10,
+          "defensive.stringified-unknown-errors": 2,
+          "defensive.empty-catch": 1,
+          "defensive.promise-default-fallbacks": 1,
+          "structure.pass-through-wrappers": 1
+        }
+      },
       "highest": {
-        "periodStart": "2026-12-07",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
         "defaultBranch": "main",
         "ref": "27f0d1a6d5dd851911d43a268d57ed39ccd3f81b",
         "blendedVsPinnedBaseline": 8.990707848946045
@@ -983,10 +991,18 @@
           "blendedVsPinnedBaseline": 8.990707848946045,
           "repoScore": 40.300000000000004,
           "findingCount": 15
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 4.664908899195081,
+          "blendedVsPinnedBaseline": 8.990707848946045,
+          "repoScore": 40.300000000000004,
+          "findingCount": 15
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 1.4043992764006763,
+        "blendedVsCurrentCohort": 1.4043992764006754,
         "blendedVsPinnedBaseline": 5.5861705479382024,
         "repoScore": 8.166666666666671,
         "findingCount": 1,
@@ -1020,9 +1036,9 @@
       "id": "openclaw",
       "repo": "openclaw/openclaw",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -1075,53 +1091,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "openclaw",
-        "repo": "openclaw/openclaw",
-        "cohort": "explicit-ai",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "f6fd02e62fc47678e25f732e077a7a288ac8958d",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 56536,
-          "directoryCount": 1015,
-          "findingCount": 18616,
-          "repoScore": 71620.9000000003,
-          "physicalLineCount": 12715144,
-          "logicalLineCount": 5963564,
-          "functionCount": 234137,
-          "normalized": {
-            "scorePerFile": 1.266819371727754,
-            "scorePerKloc": 12.009747862184476,
-            "scorePerFunction": 0.3058931309447046,
-            "findingsPerFile": 0.3292769208999575,
-            "findingsPerKloc": 3.121623244086925,
-            "findingsPerFunction": 0.07950900541136173
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 3.8966684442517203,
-          "vsPinnedBaseline": 7.5100732562042785
-        },
-        "ruleCounts": {
-          "tests.duplicate-mock-setup": 8577,
-          "defensive.promise-default-fallbacks": 3245,
-          "api.generic-status-envelopes": 1782,
-          "defensive.error-obscuring": 1712,
-          "structure.pass-through-wrappers": 1367,
-          "defensive.empty-catch": 891,
-          "defensive.stringified-unknown-errors": 772,
-          "types.generic-record-casts": 218,
-          "defensive.error-swallowing": 52
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "openclaw",
@@ -1163,6 +1132,53 @@
           "defensive.stringified-unknown-errors": 780,
           "types.generic-record-casts": 213,
           "defensive.error-swallowing": 54
+        }
+      },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "openclaw",
+        "repo": "openclaw/openclaw",
+        "cohort": "explicit-ai",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "827c0eb63eb491c80df6c1848f0f9e8e4f0be866",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 57635,
+          "directoryCount": 1019,
+          "findingCount": 19308,
+          "repoScore": 74336.10000000038,
+          "physicalLineCount": 12935843,
+          "logicalLineCount": 6125429,
+          "functionCount": 240022,
+          "normalized": {
+            "scorePerFile": 1.2897735750845907,
+            "scorePerKloc": 12.135656131186956,
+            "scorePerFunction": 0.30970536034197027,
+            "findingsPerFile": 0.33500477140626356,
+            "findingsPerKloc": 3.1521057545520486,
+            "findingsPerFunction": 0.08044262609260817
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 3.9485832446468927,
+          "vsPinnedBaseline": 7.610128972934324
+        },
+        "ruleCounts": {
+          "tests.duplicate-mock-setup": 8804,
+          "defensive.promise-default-fallbacks": 3385,
+          "api.generic-status-envelopes": 1824,
+          "defensive.error-obscuring": 1753,
+          "structure.pass-through-wrappers": 1406,
+          "defensive.empty-catch": 1084,
+          "defensive.stringified-unknown-errors": 783,
+          "types.generic-record-casts": 214,
+          "defensive.error-swallowing": 55
         }
       },
       "highest": {
@@ -1476,46 +1492,54 @@
           "blendedVsPinnedBaseline": 7.518257343354475,
           "repoScore": 72642.50000000032,
           "findingCount": 18864
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 3.9485832446468927,
+          "blendedVsPinnedBaseline": 7.610128972934324,
+          "repoScore": 74336.10000000038,
+          "findingCount": 19308
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 1.0938460844499245,
-        "blendedVsPinnedBaseline": 4.587190927640904,
-        "repoScore": 64919.89811103748,
-        "findingCount": 16523,
-        "fileCount": 49519,
-        "logicalLineCount": 5292082,
-        "functionCount": 206946,
-        "scorePerFile": 0.2655344691901089,
-        "scorePerKloc": 1.838785111296108,
-        "scorePerFunction": 0.04807360711548975,
-        "findingsPerFile": 0.025317001487553226,
-        "findingsPerKloc": 0.0358136154295674,
-        "findingsPerFunction": 0.0012426286388271396
+        "blendedVsCurrentCohort": 1.1415144982846424,
+        "blendedVsPinnedBaseline": 4.679062557220753,
+        "repoScore": 66613.49811103755,
+        "findingCount": 16967,
+        "fileCount": 49945,
+        "logicalLineCount": 5365674,
+        "functionCount": 210170,
+        "scorePerFile": 0.2855340576641956,
+        "scorePerKloc": 1.97106111178881,
+        "scorePerFunction": 0.0510090623062327,
+        "findingsPerFile": 0.0305834450083442,
+        "findingsPerKloc": 0.07084929687819308,
+        "findingsPerFunction": 0.002022419741274928
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": 0.004246386560454507,
-        "blendedVsPinnedBaseline": 0.008184087150196362,
-        "repoScore": 1021.6000000000204,
-        "findingCount": 248,
-        "fileCount": 673,
-        "logicalLineCount": 88273,
-        "functionCount": 2661,
-        "scorePerFile": 0.0029546148827499508,
-        "scorePerKloc": -0.006367731490222184,
-        "scorePerFunction": 0.0008767742065227124,
-        "findingsPerFile": 0.000461406985515056,
-        "findingsPerKloc": -0.004553170983502053,
-        "findingsPerFunction": 0.000153829578798656
+        "blendedVsCurrentCohort": 0.04766841383471787,
+        "blendedVsPinnedBaseline": 0.09187162957984896,
+        "repoScore": 1693.600000000064,
+        "findingCount": 444,
+        "fileCount": 426,
+        "logicalLineCount": 73592,
+        "functionCount": 3224,
+        "scorePerFile": 0.01999958847408667,
+        "scorePerKloc": 0.13227600049270194,
+        "scorePerFunction": 0.0029354551907429527,
+        "findingsPerFile": 0.0052664435207909754,
+        "findingsPerKloc": 0.03503568144862568,
+        "findingsPerFunction": 0.0007797911024477883
       }
     },
     {
       "id": "gstack",
       "repo": "garrytan/gstack",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -1563,53 +1587,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "gstack",
-        "repo": "garrytan/gstack",
-        "cohort": "explicit-ai",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "e065e12ef1ad050cc80e29af0e7e2780cc77d2ff",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 2972,
-          "directoryCount": 77,
-          "findingCount": 1019,
-          "repoScore": 3188.1000000000095,
-          "physicalLineCount": 738147,
-          "logicalLineCount": 247651,
-          "functionCount": 14781,
-          "normalized": {
-            "scorePerFile": 1.072711978465683,
-            "scorePerKloc": 12.873358072448767,
-            "scorePerFunction": 0.21568906028008994,
-            "findingsPerFile": 0.34286675639300135,
-            "findingsPerKloc": 4.1146613581209035,
-            "findingsPerFunction": 0.06893985521953859
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 3.723798820479829,
-          "vsPinnedBaseline": 7.176900558328338
-        },
-        "ruleCounts": {
-          "defensive.empty-catch": 369,
-          "defensive.error-obscuring": 320,
-          "structure.pass-through-wrappers": 89,
-          "defensive.stringified-unknown-errors": 73,
-          "defensive.promise-default-fallbacks": 48,
-          "tests.duplicate-mock-setup": 48,
-          "api.generic-status-envelopes": 42,
-          "types.generic-record-casts": 18,
-          "defensive.error-swallowing": 12
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "gstack",
@@ -1650,6 +1627,53 @@
           "tests.duplicate-mock-setup": 52,
           "defensive.promise-default-fallbacks": 51,
           "types.generic-record-casts": 35,
+          "defensive.error-swallowing": 12
+        }
+      },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "gstack",
+        "repo": "garrytan/gstack",
+        "cohort": "explicit-ai",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "6bcdf07b377de1a4a51e62b1bc225b0d377a8701",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 3362,
+          "directoryCount": 86,
+          "findingCount": 1309,
+          "repoScore": 4297.800000000001,
+          "physicalLineCount": 1022228,
+          "logicalLineCount": 343720,
+          "functionCount": 20150,
+          "normalized": {
+            "scorePerFile": 1.2783462224866153,
+            "scorePerKloc": 12.503782148260214,
+            "scorePerFunction": 0.2132903225806452,
+            "findingsPerFile": 0.3893515764425937,
+            "findingsPerKloc": 3.808332363551728,
+            "findingsPerFunction": 0.06496277915632755
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 3.8024582666604223,
+          "vsPinnedBaseline": 7.328501396726628
+        },
+        "ruleCounts": {
+          "defensive.empty-catch": 466,
+          "defensive.error-obscuring": 390,
+          "structure.pass-through-wrappers": 112,
+          "defensive.stringified-unknown-errors": 96,
+          "api.generic-status-envelopes": 74,
+          "defensive.promise-default-fallbacks": 59,
+          "tests.duplicate-mock-setup": 57,
+          "types.generic-record-casts": 43,
           "defensive.error-swallowing": 12
         }
       },
@@ -1964,46 +1988,54 @@
           "blendedVsPinnedBaseline": 7.230042437219804,
           "repoScore": 3758.900000000004,
           "findingCount": 1189
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 3.8024582666604223,
+          "blendedVsPinnedBaseline": 7.328501396726628,
+          "repoScore": 4297.800000000001,
+          "findingCount": 1309
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": -2.3500421690394138,
-        "blendedVsPinnedBaseline": 0.8591083233871375,
-        "repoScore": 3553.8000000000043,
-        "findingCount": 1142,
-        "fileCount": 3124,
-        "logicalLineCount": 291559,
-        "functionCount": 17538,
-        "scorePerFile": -1.4555646310799335,
-        "scorePerKloc": -9.76451464038106,
-        "scorePerFunction": -0.49398032742901776,
-        "findingsPerFile": -0.2312336840756578,
-        "findingsPerKloc": -1.1483264956375683,
-        "findingsPerFunction": -0.09482292546661787
+        "blendedVsCurrentCohort": -2.29895586036098,
+        "blendedVsPinnedBaseline": 0.9575672828939608,
+        "repoScore": 4092.700000000001,
+        "findingCount": 1262,
+        "fileCount": 3284,
+        "logicalLineCount": 334507,
+        "functionCount": 19859,
+        "scorePerFile": -1.351140957000565,
+        "scorePerKloc": -9.758238908941575,
+        "scorePerFunction": -0.49152067398292887,
+        "findingsPerFile": -0.21321252612150882,
+        "findingsPerKloc": -1.2931546656461452,
+        "findingsPerFunction": -0.0965492483350814
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": 0.027573137502159728,
-        "blendedVsPinnedBaseline": 0.053141878891466376,
-        "repoScore": 570.7999999999947,
-        "findingCount": 170,
-        "fileCount": 230,
-        "logicalLineCount": 53121,
-        "functionCount": 3048,
-        "scorePerFile": 0.10121056994156397,
-        "scorePerKloc": -0.375851655628038,
-        "scorePerFunction": -0.00485839114553363,
-        "findingsPerFile": 0.028463662095443376,
-        "findingsPerKloc": -0.16150082456059867,
-        "findingsPerFunction": -0.002250753194747518
+        "blendedVsCurrentCohort": 0.05108630867843367,
+        "blendedVsPinnedBaseline": 0.09845895950682326,
+        "repoScore": 538.8999999999969,
+        "findingCount": 120,
+        "fileCount": 160,
+        "logicalLineCount": 42948,
+        "functionCount": 2321,
+        "scorePerFile": 0.10442367407936848,
+        "scorePerKloc": 0.006275731439485455,
+        "scorePerFunction": 0.002459653446088894,
+        "findingsPerFile": 0.018021157954148992,
+        "findingsPerKloc": -0.14482817000857695,
+        "findingsPerFunction": -0.0017263228684635257
       }
     },
     {
       "id": "emdash",
       "repo": "emdash-cms/emdash",
       "cohort": "explicit-ai",
-      "pointCount": 36,
+      "pointCount": 37,
       "firstRecordedAt": "2026-04-06T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -2055,53 +2087,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "emdash",
-        "repo": "emdash-cms/emdash",
-        "cohort": "explicit-ai",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "f42fbbc52ac65291f32f9883fe9ae61ff2604f27",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 4469,
-          "directoryCount": 644,
-          "findingCount": 1450,
-          "repoScore": 5731.6,
-          "physicalLineCount": 1357469,
-          "logicalLineCount": 580013,
-          "functionCount": 20948,
-          "normalized": {
-            "scorePerFile": 1.2825240545983443,
-            "scorePerKloc": 9.881847475832439,
-            "scorePerFunction": 0.2736108459041436,
-            "findingsPerFile": 0.3244573730140971,
-            "findingsPerKloc": 2.4999439667731584,
-            "findingsPerFunction": 0.06921901852205462
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 3.485157762022592,
-          "vsPinnedBaseline": 6.716966166528647
-        },
-        "ruleCounts": {
-          "tests.duplicate-mock-setup": 369,
-          "api.generic-status-envelopes": 265,
-          "defensive.error-obscuring": 244,
-          "structure.pass-through-wrappers": 190,
-          "defensive.promise-default-fallbacks": 118,
-          "defensive.empty-catch": 88,
-          "defensive.stringified-unknown-errors": 79,
-          "defensive.error-swallowing": 65,
-          "types.generic-record-casts": 32
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "emdash",
@@ -2145,12 +2130,59 @@
           "types.generic-record-casts": 33
         }
       },
-      "highest": {
-        "periodStart": "2026-12-07",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "emdash",
+        "repo": "emdash-cms/emdash",
+        "cohort": "explicit-ai",
+        "scanMode": "default-branch-as-of-recorded-at",
         "defaultBranch": "main",
-        "ref": "9d1d536c75c6e42b0b90466a1bde026aa8c47c3f",
-        "blendedVsPinnedBaseline": 6.754265377863865
+        "ref": "e21d800d98cb0019e42d20d4699c326dd8fa9be6",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 4743,
+          "directoryCount": 664,
+          "findingCount": 1542,
+          "repoScore": 6056.300000000001,
+          "physicalLineCount": 1424041,
+          "logicalLineCount": 609253,
+          "functionCount": 21988,
+          "normalized": {
+            "scorePerFile": 1.2768922622812569,
+            "scorePerKloc": 9.94053373557455,
+            "scorePerFunction": 0.27543660178279067,
+            "findingsPerFile": 0.32511068943706517,
+            "findingsPerKloc": 2.53096825128477,
+            "findingsPerFunction": 0.07012916136074222
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 3.50588570365732,
+          "vsPinnedBaseline": 6.756915256977122
+        },
+        "ruleCounts": {
+          "tests.duplicate-mock-setup": 405,
+          "api.generic-status-envelopes": 279,
+          "defensive.error-obscuring": 260,
+          "structure.pass-through-wrappers": 203,
+          "defensive.promise-default-fallbacks": 124,
+          "defensive.empty-catch": 89,
+          "defensive.stringified-unknown-errors": 82,
+          "defensive.error-swallowing": 64,
+          "types.generic-record-casts": 36
+        }
+      },
+      "highest": {
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "defaultBranch": "main",
+        "ref": "e21d800d98cb0019e42d20d4699c326dd8fa9be6",
+        "blendedVsPinnedBaseline": 6.756915256977122
       },
       "series": [
         {
@@ -2440,46 +2472,54 @@
           "blendedVsPinnedBaseline": 6.754265377863865,
           "repoScore": 5859.800000000001,
           "findingCount": 1481
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 3.50588570365732,
+          "blendedVsPinnedBaseline": 6.756915256977122,
+          "repoScore": 6056.300000000001,
+          "findingCount": 1542
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 1.41119377280106,
-        "blendedVsPinnedBaseline": 4.579682301622325,
-        "repoScore": 5072.547420634923,
-        "findingCount": 1242,
-        "fileCount": 3480,
-        "logicalLineCount": 466969,
-        "functionCount": 17800,
-        "scorePerFile": 0.552924878585877,
-        "scorePerKloc": 3.438157301522965,
-        "scorePerFunction": 0.050843229060192646,
-        "findingsPerFile": 0.1024037326548278,
-        "findingsPerKloc": 0.5365097655984461,
-        "findingsPerFunction": 0.0014550856402429646
+        "blendedVsCurrentCohort": 1.4125686861966358,
+        "blendedVsPinnedBaseline": 4.582332180735582,
+        "repoScore": 5269.047420634923,
+        "findingCount": 1303,
+        "fileCount": 3671,
+        "logicalLineCount": 488841,
+        "functionCount": 18475,
+        "scorePerFile": 0.5425148561571161,
+        "scorePerKloc": 3.4025426768339013,
+        "scorePerFunction": 0.05133965348644029,
+        "findingsPerFile": 0.10216292824303533,
+        "findingsPerKloc": 0.5461162431792657,
+        "findingsPerFunction": 0.0020961411500960564
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": 0.01935302823915208,
-        "blendedVsPinnedBaseline": 0.03729921133521774,
-        "repoScore": 128.20000000000073,
-        "findingCount": 31,
-        "fileCount": 83,
-        "logicalLineCount": 7368,
-        "functionCount": 365,
-        "scorePerFile": 0.004778230111673443,
-        "scorePerKloc": 0.09430088443117413,
-        "scorePerFunction": 0.0013293314523994404,
-        "findingsPerFile": 0.0008941208347605367,
-        "findingsPerKloc": 0.021417806930791983,
-        "findingsPerFunction": 0.00026908732883451636
+        "blendedVsCurrentCohort": 0.0013749133955758275,
+        "blendedVsPinnedBaseline": 0.002649879113256759,
+        "repoScore": 196.5,
+        "findingCount": 61,
+        "fileCount": 191,
+        "logicalLineCount": 21872,
+        "functionCount": 675,
+        "scorePerFile": -0.010410022428760879,
+        "scorePerKloc": -0.035614624689063845,
+        "scorePerFunction": 0.0004964244262476436,
+        "findingsPerFile": -0.00024080441179247236,
+        "findingsPerKloc": 0.009606477580819561,
+        "findingsPerFunction": 0.0006410555098530918
       }
     },
     {
       "id": "hunk",
       "repo": "modem-dev/hunk",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -2526,52 +2566,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "hunk",
-        "repo": "modem-dev/hunk",
-        "cohort": "explicit-ai",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "015d39bf325cdaece3074a357785bb242e15b4c2",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 1508,
-          "directoryCount": 168,
-          "findingCount": 308,
-          "repoScore": 869.9,
-          "physicalLineCount": 373800,
-          "logicalLineCount": 147092,
-          "functionCount": 7453,
-          "normalized": {
-            "scorePerFile": 0.5768567639257294,
-            "scorePerKloc": 5.913985804802436,
-            "scorePerFunction": 0.1167181000939219,
-            "findingsPerFile": 0.20424403183023873,
-            "findingsPerKloc": 2.093927609931199,
-            "findingsPerFunction": 0.04132564068160472
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 2.004011632565289,
-          "vsPinnedBaseline": 3.8623440465027707
-        },
-        "ruleCounts": {
-          "defensive.error-obscuring": 84,
-          "structure.pass-through-wrappers": 60,
-          "defensive.empty-catch": 51,
-          "defensive.promise-default-fallbacks": 45,
-          "defensive.stringified-unknown-errors": 31,
-          "api.generic-status-envelopes": 21,
-          "types.generic-record-casts": 11,
-          "tests.duplicate-mock-setup": 5
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "hunk",
@@ -2614,12 +2608,58 @@
           "tests.duplicate-mock-setup": 5
         }
       },
-      "highest": {
-        "periodStart": "2026-11-16",
-        "recordedAt": "2026-11-16T12:07:18.263Z",
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "hunk",
+        "repo": "modem-dev/hunk",
+        "cohort": "explicit-ai",
+        "scanMode": "default-branch-as-of-recorded-at",
         "defaultBranch": "main",
-        "ref": "9edd66a9b9aa3aa4d74f547c772eb1047c7a984b",
-        "blendedVsPinnedBaseline": 3.887030043834217
+        "ref": "b37382a64a9bc6d1aadf92131e2aafa8208699e8",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 1529,
+          "directoryCount": 168,
+          "findingCount": 316,
+          "repoScore": 891.8999999999999,
+          "physicalLineCount": 378970,
+          "logicalLineCount": 148232,
+          "functionCount": 7560,
+          "normalized": {
+            "scorePerFile": 0.5833224329627207,
+            "scorePerKloc": 6.016919423606238,
+            "scorePerFunction": 0.11797619047619046,
+            "findingsPerFile": 0.2066710268149117,
+            "findingsPerKloc": 2.1317934049328082,
+            "findingsPerFunction": 0.0417989417989418
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 2.0309937795463586,
+          "vsPinnedBaseline": 3.9143469056981517
+        },
+        "ruleCounts": {
+          "defensive.error-obscuring": 86,
+          "structure.pass-through-wrappers": 62,
+          "defensive.empty-catch": 55,
+          "defensive.promise-default-fallbacks": 45,
+          "defensive.stringified-unknown-errors": 31,
+          "api.generic-status-envelopes": 21,
+          "types.generic-record-casts": 11,
+          "tests.duplicate-mock-setup": 5
+        }
+      },
+      "highest": {
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "defaultBranch": "main",
+        "ref": "b37382a64a9bc6d1aadf92131e2aafa8208699e8",
+        "blendedVsPinnedBaseline": 3.9143469056981517
       },
       "series": [
         {
@@ -2925,46 +2965,54 @@
           "blendedVsPinnedBaseline": 3.856504168070228,
           "repoScore": 869.9,
           "findingCount": 308
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 2.0309937795463586,
+          "blendedVsPinnedBaseline": 3.9143469056981517,
+          "repoScore": 891.8999999999999,
+          "findingCount": 316
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 1.232960629938301,
-        "blendedVsPinnedBaseline": 3.0545571703744,
-        "repoScore": 840.5090909090909,
-        "findingCount": 299,
-        "fileCount": 1387,
-        "logicalLineCount": 139478,
-        "functionCount": 6970,
-        "scorePerFile": 0.3386879889607201,
-        "scorePerKloc": 2.1437585624870312,
-        "scorePerFunction": 0.05683970501043672,
-        "findingsPerFile": 0.13125787237676395,
-        "findingsPerKloc": 0.9390390380055276,
-        "findingsPerFunction": 0.02298311444652908
+        "blendedVsCurrentCohort": 1.2629728498933672,
+        "blendedVsPinnedBaseline": 3.112399908002324,
+        "repoScore": 862.5090909090908,
+        "findingCount": 307,
+        "fileCount": 1405,
+        "logicalLineCount": 140420,
+        "functionCount": 7068,
+        "scorePerFile": 0.3462989725521635,
+        "scorePerKloc": 2.2546422742323147,
+        "scorePerFunction": 0.0582385703727167,
+        "findingsPerFile": 0.13409038165362136,
+        "findingsPerKloc": 0.9797196722139143,
+        "findingsPerFunction": 0.023506258872112534
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": -0.0030300729739964893,
-        "blendedVsPinnedBaseline": -0.005839878432542633,
-        "repoScore": 0,
-        "findingCount": 0,
-        "fileCount": 3,
-        "logicalLineCount": 198,
-        "functionCount": 9,
-        "scorePerFile": -0.0011453145544521037,
-        "scorePerKloc": -0.007950092941481302,
-        "scorePerFunction": -0.0001407749800114294,
-        "findingsPerFile": -0.0004055142921844668,
-        "findingsPerKloc": -0.0028148392067777195,
-        "findingsPerFunction": -0.000049843308246373674
+        "blendedVsCurrentCohort": 0.03001221995506631,
+        "blendedVsPinnedBaseline": 0.05784273762792358,
+        "repoScore": 21.999999999999886,
+        "findingCount": 8,
+        "fileCount": 18,
+        "logicalLineCount": 942,
+        "functionCount": 98,
+        "scorePerFile": 0.00761098359144341,
+        "scorePerKloc": 0.11088371174528344,
+        "scorePerFunction": 0.001398865362279983,
+        "findingsPerFile": 0.0028325092768574367,
+        "findingsPerKloc": 0.040680634208386746,
+        "findingsPerFunction": 0.0005231444255834536
       }
     },
     {
       "id": "vinext",
       "repo": "cloudflare/vinext",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -3017,53 +3065,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "vinext",
-        "repo": "cloudflare/vinext",
-        "cohort": "explicit-ai",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "f3031df766aa0930b8c96fbe43e5c4bc2bdad95b",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 6052,
-          "directoryCount": 2720,
-          "findingCount": 658,
-          "repoScore": 2359.500000000002,
-          "physicalLineCount": 809162,
-          "logicalLineCount": 299135,
-          "functionCount": 19060,
-          "normalized": {
-            "scorePerFile": 0.3898711169861206,
-            "scorePerKloc": 7.887742992294456,
-            "scorePerFunction": 0.12379328436516274,
-            "findingsPerFile": 0.10872438863185724,
-            "findingsPerKloc": 2.1996757316930484,
-            "findingsPerFunction": 0.03452256033578174
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 1.752093622245672,
-          "vsPinnedBaseline": 3.376820903047118
-        },
-        "ruleCounts": {
-          "defensive.promise-default-fallbacks": 140,
-          "structure.pass-through-wrappers": 133,
-          "defensive.error-obscuring": 115,
-          "tests.duplicate-mock-setup": 96,
-          "defensive.empty-catch": 79,
-          "defensive.stringified-unknown-errors": 51,
-          "api.generic-status-envelopes": 16,
-          "defensive.error-swallowing": 16,
-          "types.generic-record-casts": 12
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "vinext",
@@ -3101,6 +3102,53 @@
           "defensive.error-obscuring": 119,
           "tests.duplicate-mock-setup": 100,
           "defensive.empty-catch": 77,
+          "defensive.stringified-unknown-errors": 51,
+          "api.generic-status-envelopes": 16,
+          "defensive.error-swallowing": 15,
+          "types.generic-record-casts": 12
+        }
+      },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "vinext",
+        "repo": "cloudflare/vinext",
+        "cohort": "explicit-ai",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "ee9e609765ed7435fcb847b4bf0a225043597d72",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 6269,
+          "directoryCount": 2839,
+          "findingCount": 671,
+          "repoScore": 2412.000000000001,
+          "physicalLineCount": 826563,
+          "logicalLineCount": 303027,
+          "functionCount": 19505,
+          "normalized": {
+            "scorePerFile": 0.384750358908917,
+            "scorePerKloc": 7.959686760585694,
+            "scorePerFunction": 0.12366059984619333,
+            "findingsPerFile": 0.10703461477109587,
+            "findingsPerKloc": 2.214324136133084,
+            "findingsPerFunction": 0.034401435529351446
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 1.7469163703863062,
+          "vsPinnedBaseline": 3.3668427534339482
+        },
+        "ruleCounts": {
+          "defensive.promise-default-fallbacks": 142,
+          "structure.pass-through-wrappers": 136,
+          "defensive.error-obscuring": 121,
+          "tests.duplicate-mock-setup": 100,
+          "defensive.empty-catch": 78,
           "defensive.stringified-unknown-errors": 51,
           "api.generic-status-envelopes": 16,
           "defensive.error-swallowing": 15,
@@ -3418,46 +3466,54 @@
           "blendedVsPinnedBaseline": 3.3682107316981855,
           "repoScore": 2401.9000000000015,
           "findingCount": 668
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 1.7469163703863062,
+          "blendedVsPinnedBaseline": 3.3668427534339482,
+          "repoScore": 2412.000000000001,
+          "findingCount": 671
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": -0.155827753763218,
-        "blendedVsPinnedBaseline": 1.380674857432775,
-        "repoScore": 1902.0762071262086,
-        "findingCount": 515,
-        "fileCount": 5183,
-        "logicalLineCount": 246414,
-        "functionCount": 16771,
-        "scorePerFile": -0.09106245467433915,
-        "scorePerKloc": -1.0464539041968584,
-        "scorePerFunction": -0.06545750422631208,
-        "findingsPerFile": -0.038664490051653816,
-        "findingsPerKloc": -0.5430212445324791,
-        "findingsPerFunction": -0.023500742242812935
+        "blendedVsCurrentCohort": -0.15653754147804055,
+        "blendedVsPinnedBaseline": 1.3793068791685377,
+        "repoScore": 1912.176207126208,
+        "findingCount": 518,
+        "fileCount": 5220,
+        "logicalLineCount": 247499,
+        "functionCount": 16863,
+        "scorePerFile": -0.09172608806324012,
+        "scorePerKloc": -1.0416061524274323,
+        "scorePerFunction": -0.06552327330815673,
+        "findingsPerFile": -0.038818578746539975,
+        "findingsPerKloc": -0.5410425257312008,
+        "findingsPerFunction": -0.02350923820266975
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": -0.004467464144543243,
-        "blendedVsPinnedBaseline": -0.008610171348932383,
-        "repoScore": 42.399999999999636,
-        "findingCount": 10,
-        "fileCount": 180,
-        "logicalLineCount": 2807,
-        "functionCount": 353,
-        "scorePerFile": -0.004457124688302616,
-        "scorePerKloc": 0.06709601652181174,
-        "scorePerFunction": -0.00006691543712475378,
-        "findingsPerFile": -0.0015356851658752113,
-        "findingsPerKloc": 0.012669685638757144,
-        "findingsPerFunction": -0.00011262884657348149
+        "blendedVsCurrentCohort": -0.0007097877148225518,
+        "blendedVsPinnedBaseline": -0.0013679782642372906,
+        "repoScore": 10.099999999999454,
+        "findingCount": 3,
+        "fileCount": 37,
+        "logicalLineCount": 1085,
+        "functionCount": 92,
+        "scorePerFile": -0.0006636333889009638,
+        "scorePerKloc": 0.00484775176942609,
+        "scorePerFunction": -0.00006576908184464936,
+        "findingsPerFile": -0.00015408869488615917,
+        "findingsPerKloc": 0.001978718801278312,
+        "findingsPerFunction": -0.000008495959856816282
       }
     },
     {
       "id": "fulling",
       "repo": "FullAgent/fulling",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -3507,8 +3563,8 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
+        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-07",
         "repoId": "fulling",
         "repo": "FullAgent/fulling",
         "cohort": "explicit-ai",
@@ -3516,7 +3572,7 @@
         "defaultBranch": "main",
         "ref": "f48efced082a7de3517816267481c04e058672cb",
         "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
+        "analyzerCommit": "4bb283c538f403370363fcf67ae038a7322c52c3",
         "summary": {
           "fileCount": 57,
           "directoryCount": 22,
@@ -3547,8 +3603,8 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
-        "periodStart": "2026-12-07",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
         "repoId": "fulling",
         "repo": "FullAgent/fulling",
         "cohort": "explicit-ai",
@@ -3556,7 +3612,7 @@
         "defaultBranch": "main",
         "ref": "f48efced082a7de3517816267481c04e058672cb",
         "analyzerVersion": "0.4.0",
-        "analyzerCommit": "4bb283c538f403370363fcf67ae038a7322c52c3",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
         "summary": {
           "fileCount": 57,
           "directoryCount": 22,
@@ -3894,6 +3950,14 @@
           "blendedVsPinnedBaseline": 2.643415333206667,
           "repoScore": 11.5,
           "findingCount": 3
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 1.371559605686673,
+          "blendedVsPinnedBaseline": 2.643415333206667,
+          "repoScore": 11.5,
+          "findingCount": 3
         }
       ],
       "deltaFromFirst": {
@@ -3931,9 +3995,9 @@
       "id": "openusage",
       "repo": "robinebers/openusage",
       "cohort": "explicit-ai",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -3983,16 +4047,16 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
+        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-07",
         "repoId": "openusage",
         "repo": "robinebers/openusage",
         "cohort": "explicit-ai",
         "scanMode": "default-branch-as-of-recorded-at",
         "defaultBranch": "main",
-        "ref": "53f70b396698656cb5e1e3f59c40d1b86d6b5296",
+        "ref": "396b0a055c29118807b7b7407d5f9059e440b094",
         "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
+        "analyzerCommit": "4bb283c538f403370363fcf67ae038a7322c52c3",
         "summary": {
           "fileCount": 0,
           "directoryCount": 0,
@@ -4020,16 +4084,16 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
-        "periodStart": "2026-12-07",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
         "repoId": "openusage",
         "repo": "robinebers/openusage",
         "cohort": "explicit-ai",
         "scanMode": "default-branch-as-of-recorded-at",
         "defaultBranch": "main",
-        "ref": "396b0a055c29118807b7b7407d5f9059e440b094",
+        "ref": "cfe5f9439bffc8ebfc9b0bbac7e840c7c1b39438",
         "analyzerVersion": "0.4.0",
-        "analyzerCommit": "4bb283c538f403370363fcf67ae038a7322c52c3",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
         "summary": {
           "fileCount": 0,
           "directoryCount": 0,
@@ -4364,6 +4428,14 @@
           "blendedVsPinnedBaseline": null,
           "repoScore": 0,
           "findingCount": 0
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": null,
+          "blendedVsPinnedBaseline": null,
+          "repoScore": 0,
+          "findingCount": 0
         }
       ],
       "deltaFromFirst": {
@@ -4401,9 +4473,9 @@
       "id": "umami",
       "repo": "umami-software/umami",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -4454,53 +4526,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "umami",
-        "repo": "umami-software/umami",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "master",
-        "ref": "dbb8d606fbd4e99220fb83bcb4abad3e0f97f42a",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 1407,
-          "directoryCount": 295,
-          "findingCount": 129,
-          "repoScore": 467.1,
-          "physicalLineCount": 151951,
-          "logicalLineCount": 95091,
-          "functionCount": 2797,
-          "normalized": {
-            "scorePerFile": 0.33198294243070364,
-            "scorePerKloc": 4.912136795280311,
-            "scorePerFunction": 0.16700035752592063,
-            "findingsPerFile": 0.09168443496801706,
-            "findingsPerKloc": 1.3565952613812033,
-            "findingsPerFunction": 0.04612084376117268
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 1.5593915710351787,
-          "vsPinnedBaseline": 3.0054250447860635
-        },
-        "ruleCounts": {
-          "tests.duplicate-mock-setup": 72,
-          "structure.pass-through-wrappers": 19,
-          "defensive.error-obscuring": 17,
-          "api.generic-status-envelopes": 6,
-          "defensive.empty-catch": 6,
-          "defensive.promise-default-fallbacks": 4,
-          "types.generic-record-casts": 3,
-          "defensive.error-swallowing": 1,
-          "defensive.stringified-unknown-errors": 1
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "umami",
@@ -4544,9 +4569,56 @@
           "defensive.stringified-unknown-errors": 1
         }
       },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "umami",
+        "repo": "umami-software/umami",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "master",
+        "ref": "71b7be542490e6b7b342e4cf6873af592fbc1833",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 1447,
+          "directoryCount": 301,
+          "findingCount": 140,
+          "repoScore": 525.5999999999999,
+          "physicalLineCount": 158899,
+          "logicalLineCount": 98835,
+          "functionCount": 2879,
+          "normalized": {
+            "scorePerFile": 0.36323427781617135,
+            "scorePerKloc": 5.317954166034299,
+            "scorePerFunction": 0.18256339006599512,
+            "findingsPerFile": 0.0967519004837595,
+            "findingsPerKloc": 1.4165022512267922,
+            "findingsPerFunction": 0.048627995831886074
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 1.6692271054678807,
+          "vsPinnedBaseline": 3.2171117513984195
+        },
+        "ruleCounts": {
+          "tests.duplicate-mock-setup": 80,
+          "structure.pass-through-wrappers": 19,
+          "defensive.error-obscuring": 18,
+          "api.generic-status-envelopes": 7,
+          "defensive.empty-catch": 6,
+          "defensive.promise-default-fallbacks": 5,
+          "types.generic-record-casts": 3,
+          "defensive.error-swallowing": 1,
+          "defensive.stringified-unknown-errors": 1
+        }
+      },
       "highest": {
-        "periodStart": "2026-12-07",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
         "defaultBranch": "master",
         "ref": "71b7be542490e6b7b342e4cf6873af592fbc1833",
         "blendedVsPinnedBaseline": 3.2171117513984195
@@ -4855,10 +4927,18 @@
           "blendedVsPinnedBaseline": 3.2171117513984195,
           "repoScore": 525.5999999999999,
           "findingCount": 140
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 1.6692271054678807,
+          "blendedVsPinnedBaseline": 3.2171117513984195,
+          "repoScore": 525.5999999999999,
+          "findingCount": 140
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 0.6692271054678809,
+        "blendedVsCurrentCohort": 0.6692271054678807,
         "blendedVsPinnedBaseline": 2.172938387453553,
         "repoScore": 373.73143939393924,
         "findingCount": 81,
@@ -4873,28 +4953,28 @@
         "findingsPerFunction": 0.01071025804268299
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": 0.10983553443270222,
-        "blendedVsPinnedBaseline": 0.211686706612356,
-        "repoScore": 58.499999999999886,
-        "findingCount": 11,
-        "fileCount": 40,
-        "logicalLineCount": 3744,
-        "functionCount": 82,
-        "scorePerFile": 0.031251335385467705,
-        "scorePerKloc": 0.4058173707539874,
-        "scorePerFunction": 0.01556303254007449,
-        "findingsPerFile": 0.005067465515742442,
-        "findingsPerKloc": 0.05990698984558884,
-        "findingsPerFunction": 0.002507152070713392
+        "blendedVsCurrentCohort": -2.220446049250313e-16,
+        "blendedVsPinnedBaseline": 0,
+        "repoScore": 0,
+        "findingCount": 0,
+        "fileCount": 0,
+        "logicalLineCount": 0,
+        "functionCount": 0,
+        "scorePerFile": 0,
+        "scorePerKloc": 0,
+        "scorePerFunction": 0,
+        "findingsPerFile": 0,
+        "findingsPerKloc": 0,
+        "findingsPerFunction": 0
       }
     },
     {
       "id": "astro",
       "repo": "withastro/astro",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -4946,51 +5026,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "astro",
-        "repo": "withastro/astro",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "a51d0111d2255e56151c1060e91c6e5acdb35f7b",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 3363,
-          "directoryCount": 1290,
-          "findingCount": 233,
-          "repoScore": 648.0999999999998,
-          "physicalLineCount": 287633,
-          "logicalLineCount": 158120,
-          "functionCount": 5582,
-          "normalized": {
-            "scorePerFile": 0.19271483794231334,
-            "scorePerKloc": 4.0987857323551715,
-            "scorePerFunction": 0.11610533858831956,
-            "findingsPerFile": 0.06928337793636634,
-            "findingsPerKloc": 1.4735643814824184,
-            "findingsPerFunction": 0.041741311357936225
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 1.2378324280934152,
-          "vsPinnedBaseline": 2.385682114576704
-        },
-        "ruleCounts": {
-          "structure.pass-through-wrappers": 85,
-          "defensive.empty-catch": 58,
-          "defensive.error-obscuring": 40,
-          "defensive.promise-default-fallbacks": 25,
-          "defensive.error-swallowing": 13,
-          "defensive.stringified-unknown-errors": 9,
-          "types.generic-record-casts": 3
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "astro",
@@ -5029,6 +5064,51 @@
           "defensive.promise-default-fallbacks": 26,
           "defensive.error-swallowing": 14,
           "defensive.stringified-unknown-errors": 9,
+          "types.generic-record-casts": 3
+        }
+      },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "astro",
+        "repo": "withastro/astro",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "ef610e2314c84853b60c319b29defeab82a2ace1",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 3475,
+          "directoryCount": 1318,
+          "findingCount": 238,
+          "repoScore": 665.0999999999998,
+          "physicalLineCount": 297704,
+          "logicalLineCount": 162794,
+          "functionCount": 5827,
+          "normalized": {
+            "scorePerFile": 0.19139568345323735,
+            "scorePerKloc": 4.08553140779144,
+            "scorePerFunction": 0.11414106744465416,
+            "findingsPerFile": 0.06848920863309353,
+            "findingsPerKloc": 1.4619703428873299,
+            "findingsPerFunction": 0.0408443452891711
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 1.2238173289356535,
+          "vsPinnedBaseline": 2.3586707270610368
+        },
+        "ruleCounts": {
+          "structure.pass-through-wrappers": 86,
+          "defensive.empty-catch": 58,
+          "defensive.error-obscuring": 41,
+          "defensive.promise-default-fallbacks": 26,
+          "defensive.error-swallowing": 14,
+          "defensive.stringified-unknown-errors": 10,
           "types.generic-record-casts": 3
         }
       },
@@ -5343,46 +5423,54 @@
           "blendedVsPinnedBaseline": 2.3788943067387294,
           "repoScore": 653.9999999999999,
           "findingCount": 233
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 1.2238173289356535,
+          "blendedVsPinnedBaseline": 2.3586707270610368,
+          "repoScore": 665.0999999999998,
+          "findingCount": 238
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": -0.24647774645439524,
-        "blendedVsPinnedBaseline": 0.8326946480533675,
-        "repoScore": -115.7916666666664,
-        "findingCount": -37,
-        "fileCount": 653,
-        "logicalLineCount": 32056,
-        "functionCount": 1415,
-        "scorePerFile": -0.08824183239533306,
-        "scorePerKloc": -1.9539980665410575,
-        "scorePerFunction": -0.06642269902307392,
-        "findingsPerFile": -0.02988508493665916,
-        "findingsPerKloc": -0.6626079284941255,
-        "findingsPerFunction": -0.02265582052891974
+        "blendedVsCurrentCohort": -0.25697093101751145,
+        "blendedVsPinnedBaseline": 0.8124710683756748,
+        "repoScore": -104.69166666666649,
+        "findingCount": -32,
+        "fileCount": 736,
+        "logicalLineCount": 35995,
+        "functionCount": 1610,
+        "scorePerFile": -0.0896527527156806,
+        "scorePerKloc": -1.9854286681292397,
+        "scorePerFunction": -0.06840379066932883,
+        "findingsPerFile": -0.030086914039414686,
+        "findingsPerKloc": -0.6673839895600866,
+        "findingsPerFunction": -0.02318221387611228
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": -0.003521914594645459,
-        "blendedVsPinnedBaseline": -0.006787807837974835,
-        "repoScore": 5.900000000000091,
-        "findingCount": 0,
-        "fileCount": 29,
-        "logicalLineCount": 735,
-        "functionCount": 50,
-        "scorePerFile": 0.00009176583127154525,
-        "scorePerKloc": 0.018176277024450904,
-        "scorePerFunction": 0.000016820502589512398,
-        "findingsPerFile": -0.0005923402005172801,
-        "findingsPerKloc": -0.006817977529127495,
-        "findingsPerFunction": -0.00037057272157258597
+        "blendedVsCurrentCohort": -0.010493184563116209,
+        "blendedVsPinnedBaseline": -0.020223579677692616,
+        "repoScore": 11.099999999999909,
+        "findingCount": 5,
+        "fileCount": 83,
+        "logicalLineCount": 3939,
+        "functionCount": 195,
+        "scorePerFile": -0.0014109203203475362,
+        "scorePerKloc": -0.03143060158818223,
+        "scorePerFunction": -0.001981091646254915,
+        "findingsPerFile": -0.0002018291027555269,
+        "findingsPerKloc": -0.004776061065961068,
+        "findingsPerFunction": -0.0005263933471925386
       }
     },
     {
       "id": "node-notifier",
       "repo": "mikaelbr/node-notifier",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -5426,47 +5514,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "node-notifier",
-        "repo": "mikaelbr/node-notifier",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "master",
-        "ref": "03e8e66ae30387b51991d413bcb876403047d6aa",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 37,
-          "directoryCount": 8,
-          "findingCount": 4,
-          "repoScore": 8.200000000000001,
-          "physicalLineCount": 4846,
-          "logicalLineCount": 3249,
-          "functionCount": 84,
-          "normalized": {
-            "scorePerFile": 0.22162162162162166,
-            "scorePerKloc": 2.5238534933825796,
-            "scorePerFunction": 0.09761904761904763,
-            "findingsPerFile": 0.10810810810810811,
-            "findingsPerKloc": 1.2311480455524777,
-            "findingsPerFunction": 0.047619047619047616
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 1.2129905043647933,
-          "vsPinnedBaseline": 2.3378041209274874
-        },
-        "ruleCounts": {
-          "defensive.empty-catch": 2,
-          "defensive.error-obscuring": 1,
-          "structure.pass-through-wrappers": 1
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "node-notifier",
@@ -5496,6 +5543,47 @@
         },
         "blended": {
           "vsCurrentCohort": 1.2129905043647935,
+          "vsPinnedBaseline": 2.3378041209274874
+        },
+        "ruleCounts": {
+          "defensive.empty-catch": 2,
+          "defensive.error-obscuring": 1,
+          "structure.pass-through-wrappers": 1
+        }
+      },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "node-notifier",
+        "repo": "mikaelbr/node-notifier",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "master",
+        "ref": "03e8e66ae30387b51991d413bcb876403047d6aa",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 37,
+          "directoryCount": 8,
+          "findingCount": 4,
+          "repoScore": 8.200000000000001,
+          "physicalLineCount": 4846,
+          "logicalLineCount": 3249,
+          "functionCount": 84,
+          "normalized": {
+            "scorePerFile": 0.22162162162162166,
+            "scorePerKloc": 2.5238534933825796,
+            "scorePerFunction": 0.09761904761904763,
+            "findingsPerFile": 0.10810810810810811,
+            "findingsPerKloc": 1.2311480455524777,
+            "findingsPerFunction": 0.047619047619047616
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 1.2129905043647933,
           "vsPinnedBaseline": 2.3378041209274874
         },
         "ruleCounts": {
@@ -5815,10 +5903,18 @@
           "blendedVsPinnedBaseline": 2.3378041209274874,
           "repoScore": 8.200000000000001,
           "findingCount": 4
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 1.2129905043647933,
+          "blendedVsPinnedBaseline": 2.3378041209274874,
+          "repoScore": 8.200000000000001,
+          "findingCount": 4
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 0.817881803255471,
+        "blendedVsCurrentCohort": 0.8178818032554708,
         "blendedVsPinnedBaseline": 1.9252421393662793,
         "repoScore": 6.300000000000001,
         "findingCount": 3,
@@ -5833,7 +5929,7 @@
         "findingsPerFunction": 0.023809523809523808
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": 2.220446049250313e-16,
+        "blendedVsCurrentCohort": -2.220446049250313e-16,
         "blendedVsPinnedBaseline": 0,
         "repoScore": 0,
         "findingCount": 0,
@@ -5852,9 +5948,9 @@
       "id": "vite",
       "repo": "vitejs/vite",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -5907,52 +6003,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "vite",
-        "repo": "vitejs/vite",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "fe22a738265a85ca063572b4159a4d4b7c2c125b",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 1697,
-          "directoryCount": 717,
-          "findingCount": 93,
-          "repoScore": 293.20000000000005,
-          "physicalLineCount": 118773,
-          "logicalLineCount": 56157,
-          "functionCount": 2793,
-          "normalized": {
-            "scorePerFile": 0.17277548615203303,
-            "scorePerKloc": 5.221076624463558,
-            "scorePerFunction": 0.10497672753311853,
-            "findingsPerFile": 0.05480259281084266,
-            "findingsPerKloc": 1.6560713713339388,
-            "findingsPerFunction": 0.03329752953813104
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 1.1751733963827553,
-          "vsPinnedBaseline": 2.264918974206355
-        },
-        "ruleCounts": {
-          "structure.pass-through-wrappers": 30,
-          "defensive.empty-catch": 20,
-          "defensive.error-obscuring": 15,
-          "tests.duplicate-mock-setup": 10,
-          "defensive.promise-default-fallbacks": 8,
-          "defensive.error-swallowing": 6,
-          "api.generic-status-envelopes": 3,
-          "defensive.stringified-unknown-errors": 1
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "vite",
@@ -5995,12 +6045,58 @@
           "defensive.stringified-unknown-errors": 1
         }
       },
-      "highest": {
-        "periodStart": "2026-11-23",
-        "recordedAt": "2026-11-23T12:05:27.798Z",
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "vite",
+        "repo": "vitejs/vite",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
         "defaultBranch": "main",
-        "ref": "3567471998e3da315675086f44368e266c9c0e33",
-        "blendedVsPinnedBaseline": 2.272599897308656
+        "ref": "c271288a5bde1c9231fd65d1ebc4ee38f1709c8f",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 1706,
+          "directoryCount": 720,
+          "findingCount": 95,
+          "repoScore": 300.20000000000005,
+          "physicalLineCount": 119729,
+          "logicalLineCount": 56345,
+          "functionCount": 2812,
+          "normalized": {
+            "scorePerFile": 0.17596717467760847,
+            "scorePerKloc": 5.327890673529152,
+            "scorePerFunction": 0.10675675675675678,
+            "findingsPerFile": 0.05568581477139507,
+            "findingsPerKloc": 1.6860413523826427,
+            "findingsPerFunction": 0.033783783783783786
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 1.1956790619600157,
+          "vsPinnedBaseline": 2.3044396706309187
+        },
+        "ruleCounts": {
+          "structure.pass-through-wrappers": 30,
+          "defensive.empty-catch": 21,
+          "defensive.error-obscuring": 15,
+          "tests.duplicate-mock-setup": 11,
+          "defensive.promise-default-fallbacks": 8,
+          "defensive.error-swallowing": 6,
+          "api.generic-status-envelopes": 3,
+          "defensive.stringified-unknown-errors": 1
+        }
+      },
+      "highest": {
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "defaultBranch": "main",
+        "ref": "c271288a5bde1c9231fd65d1ebc4ee38f1709c8f",
+        "blendedVsPinnedBaseline": 2.3044396706309187
       },
       "series": [
         {
@@ -6306,46 +6402,54 @@
           "blendedVsPinnedBaseline": 2.261044375125954,
           "repoScore": 293.20000000000005,
           "findingCount": 93
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 1.1956790619600157,
+          "blendedVsPinnedBaseline": 2.3044396706309187,
+          "repoScore": 300.20000000000005,
+          "findingCount": 95
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": -0.28126612151621844,
-        "blendedVsPinnedBaseline": 0.7423681994227016,
-        "repoScore": -87.44387822322602,
-        "findingCount": -22,
-        "fileCount": 280,
-        "logicalLineCount": 10284,
-        "functionCount": 509,
-        "scorePerFile": -0.09558848093599182,
-        "scorePerKloc": -3.0671439616428557,
-        "scorePerFunction": -0.061538731462775303,
-        "findingsPerFile": -0.026280033140016576,
-        "findingsPerKloc": -0.8481154582343782,
-        "findingsPerFunction": -0.01701232714371792
+        "blendedVsCurrentCohort": -0.25875008567282887,
+        "blendedVsPinnedBaseline": 0.7857634949276664,
+        "repoScore": -80.44387822322602,
+        "findingCount": -20,
+        "fileCount": 286,
+        "logicalLineCount": 10363,
+        "functionCount": 524,
+        "scorePerFile": -0.0920918944936775,
+        "scorePerKloc": -2.950215503305828,
+        "scorePerFunction": -0.059608574634513356,
+        "findingsPerFile": -0.025300100721562677,
+        "findingsPerKloc": -0.814937291434503,
+        "findingsPerFunction": -0.016478453978453975
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": -0.002010370266129158,
-        "blendedVsPinnedBaseline": -0.0038745990804009978,
-        "repoScore": 0,
-        "findingCount": 0,
-        "fileCount": 3,
-        "logicalLineCount": 109,
-        "functionCount": 4,
-        "scorePerFile": -0.00030489791673887767,
-        "scorePerKloc": -0.010114409271434255,
-        "scorePerFunction": -0.00015012760462369823,
-        "findingsPerFile": -0.00009671045790148741,
-        "findingsPerKloc": -0.003208185751171211,
-        "findingsPerFunction": -0.00004761891961119896
+        "blendedVsCurrentCohort": 0.02251603584338957,
+        "blendedVsPinnedBaseline": 0.04339529550496479,
+        "repoScore": 7,
+        "findingCount": 2,
+        "fileCount": 6,
+        "logicalLineCount": 79,
+        "functionCount": 15,
+        "scorePerFile": 0.00349658644231432,
+        "scorePerKloc": 0.11692845833702759,
+        "scorePerFunction": 0.0019301568282619475,
+        "findingsPerFile": 0.0009799324184538993,
+        "findingsPerKloc": 0.033178166799875175,
+        "findingsPerFunction": 0.0005338731652639456
       }
     },
     {
       "id": "zustand",
       "repo": "pmndrs/zustand",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -6394,49 +6498,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "zustand",
-        "repo": "pmndrs/zustand",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "5d66d53be80363b94491868b41325ea058fd16bb",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 51,
-          "directoryCount": 15,
-          "findingCount": 6,
-          "repoScore": 14.9,
-          "physicalLineCount": 11338,
-          "logicalLineCount": 8549,
-          "functionCount": 186,
-          "normalized": {
-            "scorePerFile": 0.29215686274509806,
-            "scorePerKloc": 1.7428939057199675,
-            "scorePerFunction": 0.08010752688172043,
-            "findingsPerFile": 0.11764705882352941,
-            "findingsPerKloc": 0.7018364721020003,
-            "findingsPerFunction": 0.03225806451612903
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 1,
-          "vsPinnedBaseline": 1.9273062010915945
-        },
-        "ruleCounts": {
-          "defensive.error-obscuring": 2,
-          "defensive.empty-catch": 1,
-          "defensive.error-swallowing": 1,
-          "defensive.promise-default-fallbacks": 1,
-          "structure.pass-through-wrappers": 1
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "zustand",
@@ -6476,9 +6537,52 @@
           "structure.pass-through-wrappers": 1
         }
       },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "zustand",
+        "repo": "pmndrs/zustand",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 51,
+          "directoryCount": 15,
+          "findingCount": 6,
+          "repoScore": 14.9,
+          "physicalLineCount": 11338,
+          "logicalLineCount": 8549,
+          "functionCount": 186,
+          "normalized": {
+            "scorePerFile": 0.29215686274509806,
+            "scorePerKloc": 1.7428939057199675,
+            "scorePerFunction": 0.08010752688172043,
+            "findingsPerFile": 0.11764705882352941,
+            "findingsPerKloc": 0.7018364721020003,
+            "findingsPerFunction": 0.03225806451612903
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 1,
+          "vsPinnedBaseline": 1.9273062010915945
+        },
+        "ruleCounts": {
+          "defensive.error-obscuring": 2,
+          "defensive.empty-catch": 1,
+          "defensive.error-swallowing": 1,
+          "defensive.promise-default-fallbacks": 1,
+          "structure.pass-through-wrappers": 1
+        }
+      },
       "highest": {
-        "periodStart": "2026-12-07",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
         "defaultBranch": "main",
         "ref": "e76346b36c1e29e4de747996748fda3b22cda6d9",
         "blendedVsPinnedBaseline": 1.9273062010915945
@@ -6787,6 +6891,14 @@
           "blendedVsPinnedBaseline": 1.9273062010915945,
           "repoScore": 14.9,
           "findingCount": 6
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 1,
+          "blendedVsPinnedBaseline": 1.9273062010915945,
+          "repoScore": 14.9,
+          "findingCount": 6
         }
       ],
       "deltaFromFirst": {
@@ -6824,9 +6936,9 @@
       "id": "payload",
       "repo": "payloadcms/payload",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -6880,53 +6992,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "payload",
-        "repo": "payloadcms/payload",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "4dbf8d7e2238622ed4280c7191892525433b7ba1",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 8255,
-          "directoryCount": 2928,
-          "findingCount": 386,
-          "repoScore": 1305.5,
-          "physicalLineCount": 1162078,
-          "logicalLineCount": 681480,
-          "functionCount": 8687,
-          "normalized": {
-            "scorePerFile": 0.1581465778316172,
-            "scorePerKloc": 1.9156835123554616,
-            "scorePerFunction": 0.15028203062046736,
-            "findingsPerFile": 0.0467595396729255,
-            "findingsPerKloc": 0.5664142748136409,
-            "findingsPerFunction": 0.044434212040980775
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 0.8888588595579489,
-          "vsPinnedBaseline": 1.7131031919212374
-        },
-        "ruleCounts": {
-          "tests.duplicate-mock-setup": 75,
-          "defensive.error-obscuring": 70,
-          "defensive.empty-catch": 58,
-          "defensive.promise-default-fallbacks": 54,
-          "defensive.stringified-unknown-errors": 35,
-          "defensive.error-swallowing": 32,
-          "structure.pass-through-wrappers": 32,
-          "api.generic-status-envelopes": 23,
-          "types.generic-record-casts": 7
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "payload",
@@ -6968,6 +7033,53 @@
           "structure.pass-through-wrappers": 32,
           "api.generic-status-envelopes": 23,
           "types.generic-record-casts": 7
+        }
+      },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "payload",
+        "repo": "payloadcms/payload",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "6721b1316f39373419f3dd20584080585ed7171f",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 8436,
+          "directoryCount": 2971,
+          "findingCount": 407,
+          "repoScore": 1370.7,
+          "physicalLineCount": 1243645,
+          "logicalLineCount": 715266,
+          "functionCount": 9073,
+          "normalized": {
+            "scorePerFile": 0.16248221906116644,
+            "scorePerKloc": 1.9163500012582733,
+            "scorePerFunction": 0.1510746169954811,
+            "findingsPerFile": 0.04824561403508772,
+            "findingsPerKloc": 0.569019078217055,
+            "findingsPerFunction": 0.04485837099085198
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 0.9004939021593105,
+          "vsPinnedBaseline": 1.7355274816768067
+        },
+        "ruleCounts": {
+          "tests.duplicate-mock-setup": 81,
+          "defensive.error-obscuring": 75,
+          "defensive.promise-default-fallbacks": 60,
+          "defensive.empty-catch": 58,
+          "defensive.stringified-unknown-errors": 36,
+          "defensive.error-swallowing": 33,
+          "structure.pass-through-wrappers": 33,
+          "api.generic-status-envelopes": 23,
+          "types.generic-record-casts": 8
         }
       },
       "highest": {
@@ -7281,46 +7393,54 @@
           "blendedVsPinnedBaseline": 1.7228346025344266,
           "repoScore": 1326.5,
           "findingCount": 392
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 0.9004939021593105,
+          "blendedVsPinnedBaseline": 1.7355274816768067,
+          "repoScore": 1370.7,
+          "findingCount": 407
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": -0.3706174781693363,
-        "blendedVsPinnedBaseline": 0.4024506875946532,
-        "repoScore": -136.1718101343099,
-        "findingCount": -103,
-        "fileCount": 2205,
-        "logicalLineCount": 225078,
-        "functionCount": 3401,
-        "scorePerFile": -0.08011947196811905,
-        "scorePerKloc": -1.2365547927020706,
-        "scorePerFunction": -0.11909400071804388,
-        "findingsPerFile": -0.033969931304506325,
-        "findingsPerKloc": -0.5013524603531437,
-        "findingsPerFunction": -0.04674762367724327
+        "blendedVsCurrentCohort": -0.36403166469808246,
+        "blendedVsPinnedBaseline": 0.41514356673703334,
+        "repoScore": -91.97181013430986,
+        "findingCount": -88,
+        "fileCount": 2339,
+        "logicalLineCount": 253572,
+        "functionCount": 3641,
+        "scorePerFile": -0.07741802862364738,
+        "scorePerKloc": -1.2517046196254935,
+        "scorePerFunction": -0.11819486204249938,
+        "findingsPerFile": -0.032941855212083024,
+        "findingsPerKloc": -0.5031196110446639,
+        "findingsPerFunction": -0.04626828585745435
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": 0.005049229130107746,
-        "blendedVsPinnedBaseline": 0.009731410613189162,
-        "repoScore": 21,
-        "findingCount": 6,
-        "fileCount": 47,
-        "logicalLineCount": 5292,
-        "functionCount": 146,
-        "scorePerFile": 0.0016341978850775707,
-        "scorePerKloc": 0.01581631582623455,
-        "scorePerFunction": -0.00010655230053074893,
-        "findingsPerFile": 0.0004579982697389129,
-        "findingsPerKloc": 0.004371954094934183,
-        "findingsPerFunction": -0.0000551788699177172
+        "blendedVsCurrentCohort": 0.006585813471253865,
+        "blendedVsPinnedBaseline": 0.012692879142380153,
+        "repoScore": 44.200000000000045,
+        "findingCount": 15,
+        "fileCount": 134,
+        "logicalLineCount": 28494,
+        "functionCount": 240,
+        "scorePerFile": 0.0027014433444716712,
+        "scorePerKloc": -0.015149826923422927,
+        "scorePerFunction": 0.000899138675544503,
+        "findingsPerFile": 0.001028076092423301,
+        "findingsPerKloc": -0.001767150691520114,
+        "findingsPerFunction": 0.0004793378197889206
       }
     },
     {
       "id": "tsup",
       "repo": "egoist/tsup",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -7366,46 +7486,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "tsup",
-        "repo": "egoist/tsup",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "main",
-        "ref": "198479b814f5981032dc0b7cd52c4b9e4b699ac3",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 48,
-          "directoryCount": 8,
-          "findingCount": 3,
-          "repoScore": 7,
-          "physicalLineCount": 6664,
-          "logicalLineCount": 2800,
-          "functionCount": 140,
-          "normalized": {
-            "scorePerFile": 0.14583333333333334,
-            "scorePerKloc": 2.5,
-            "scorePerFunction": 0.05,
-            "findingsPerFile": 0.0625,
-            "findingsPerKloc": 1.0714285714285714,
-            "findingsPerFunction": 0.02142857142857143
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 0.7887352771930206,
-          "vsPinnedBaseline": 1.5201343907538065
-        },
-        "ruleCounts": {
-          "structure.pass-through-wrappers": 2,
-          "defensive.error-obscuring": 1
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "tsup",
@@ -7442,9 +7522,49 @@
           "defensive.error-obscuring": 1
         }
       },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "tsup",
+        "repo": "egoist/tsup",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "main",
+        "ref": "198479b814f5981032dc0b7cd52c4b9e4b699ac3",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 48,
+          "directoryCount": 8,
+          "findingCount": 3,
+          "repoScore": 7,
+          "physicalLineCount": 6664,
+          "logicalLineCount": 2800,
+          "functionCount": 140,
+          "normalized": {
+            "scorePerFile": 0.14583333333333334,
+            "scorePerKloc": 2.5,
+            "scorePerFunction": 0.05,
+            "findingsPerFile": 0.0625,
+            "findingsPerKloc": 1.0714285714285714,
+            "findingsPerFunction": 0.02142857142857143
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 0.7887352771930206,
+          "vsPinnedBaseline": 1.5201343907538065
+        },
+        "ruleCounts": {
+          "structure.pass-through-wrappers": 2,
+          "defensive.error-obscuring": 1
+        }
+      },
       "highest": {
-        "periodStart": "2026-12-07",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
         "defaultBranch": "main",
         "ref": "198479b814f5981032dc0b7cd52c4b9e4b699ac3",
         "blendedVsPinnedBaseline": 1.5201343907538065
@@ -7753,10 +7873,18 @@
           "blendedVsPinnedBaseline": 1.5201343907538065,
           "repoScore": 7,
           "findingCount": 3
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 0.7887352771930206,
+          "blendedVsPinnedBaseline": 1.5201343907538065,
+          "repoScore": 7,
+          "findingCount": 3
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": -0.09324481000236906,
+        "blendedVsCurrentCohort": -0.09324481000236895,
         "blendedVsPinnedBaseline": 0.5991942761746099,
         "repoScore": -3.1428571428571423,
         "findingCount": -1,
@@ -7771,7 +7899,7 @@
         "findingsPerFunction": -0.007142857142857142
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": -1.1102230246251565e-16,
+        "blendedVsCurrentCohort": 1.1102230246251565e-16,
         "blendedVsPinnedBaseline": 0,
         "repoScore": 0,
         "findingCount": 0,
@@ -7790,9 +7918,9 @@
       "id": "execa",
       "repo": "sindresorhus/execa",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -7841,8 +7969,8 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
+        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-07",
         "repoId": "execa",
         "repo": "sindresorhus/execa",
         "cohort": "mature-oss",
@@ -7850,7 +7978,7 @@
         "defaultBranch": "main",
         "ref": "6f856d55bd3ea8b3f240a7fc4502d2ac50697eec",
         "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
+        "analyzerCommit": "4bb283c538f403370363fcf67ae038a7322c52c3",
         "summary": {
           "fileCount": 639,
           "directoryCount": 46,
@@ -7883,8 +8011,8 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
-        "periodStart": "2026-12-07",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
         "repoId": "execa",
         "repo": "sindresorhus/execa",
         "cohort": "mature-oss",
@@ -7892,7 +8020,7 @@
         "defaultBranch": "main",
         "ref": "6f856d55bd3ea8b3f240a7fc4502d2ac50697eec",
         "analyzerVersion": "0.4.0",
-        "analyzerCommit": "4bb283c538f403370363fcf67ae038a7322c52c3",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
         "summary": {
           "fileCount": 639,
           "directoryCount": 46,
@@ -8232,6 +8360,14 @@
           "blendedVsPinnedBaseline": 1.3081708870615787,
           "repoScore": 77.9,
           "findingCount": 22
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 0.678756124128409,
+          "blendedVsPinnedBaseline": 1.3081708870615787,
+          "repoScore": 77.9,
+          "findingCount": 22
         }
       ],
       "deltaFromFirst": {
@@ -8269,9 +8405,9 @@
       "id": "hyper",
       "repo": "vercel/hyper",
       "cohort": "mature-oss",
-      "pointCount": 38,
+      "pointCount": 39,
       "firstRecordedAt": "2026-03-23T12:00:00Z",
-      "latestRecordedAt": "2026-12-07T12:04:57.156Z",
+      "latestRecordedAt": "2026-12-14T12:05:55.312Z",
       "first": {
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
@@ -8319,48 +8455,6 @@
         "schemaVersion": 1,
         "benchmarkSetId": "known-ai-vs-solid-oss",
         "benchmarkSetName": "Known AI repos vs older solid OSS repos",
-        "recordedAt": "2026-11-30T12:05:17.582Z",
-        "periodStart": "2026-11-30",
-        "repoId": "hyper",
-        "repo": "vercel/hyper",
-        "cohort": "mature-oss",
-        "scanMode": "default-branch-as-of-recorded-at",
-        "defaultBranch": "canary",
-        "ref": "890a332ed9c35ed87343647d3ec6611b8045b157",
-        "analyzerVersion": "0.4.0",
-        "analyzerCommit": "5e7fa27eded2699f9adbd41b44bcc096c8073c93",
-        "summary": {
-          "fileCount": 116,
-          "directoryCount": 21,
-          "findingCount": 18,
-          "repoScore": 77.60000000000001,
-          "physicalLineCount": 162966,
-          "logicalLineCount": 65199,
-          "functionCount": 5359,
-          "normalized": {
-            "scorePerFile": 0.6689655172413794,
-            "scorePerKloc": 1.1902023037163147,
-            "scorePerFunction": 0.01448031349132301,
-            "findingsPerFile": 0.15517241379310345,
-            "findingsPerKloc": 0.27607785395481527,
-            "findingsPerFunction": 0.003358835603657399
-          }
-        },
-        "blended": {
-          "vsCurrentCohort": 0.49808516390670743,
-          "vsPinnedBaseline": 0.9599626250691204
-        },
-        "ruleCounts": {
-          "defensive.error-swallowing": 8,
-          "structure.pass-through-wrappers": 5,
-          "defensive.empty-catch": 3,
-          "defensive.error-obscuring": 2
-        }
-      },
-      "latest": {
-        "schemaVersion": 1,
-        "benchmarkSetId": "known-ai-vs-solid-oss",
-        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
         "recordedAt": "2026-12-07T12:04:57.156Z",
         "periodStart": "2026-12-07",
         "repoId": "hyper",
@@ -8399,9 +8493,51 @@
           "defensive.error-obscuring": 2
         }
       },
+      "latest": {
+        "schemaVersion": 1,
+        "benchmarkSetId": "known-ai-vs-solid-oss",
+        "benchmarkSetName": "Known AI repos vs older solid OSS repos",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
+        "periodStart": "2026-12-14",
+        "repoId": "hyper",
+        "repo": "vercel/hyper",
+        "cohort": "mature-oss",
+        "scanMode": "default-branch-as-of-recorded-at",
+        "defaultBranch": "canary",
+        "ref": "890a332ed9c35ed87343647d3ec6611b8045b157",
+        "analyzerVersion": "0.4.0",
+        "analyzerCommit": "bb366ef0b5ebb8c25e4c5f8c2dcb6533a55b23ce",
+        "summary": {
+          "fileCount": 116,
+          "directoryCount": 21,
+          "findingCount": 18,
+          "repoScore": 77.60000000000001,
+          "physicalLineCount": 162966,
+          "logicalLineCount": 65199,
+          "functionCount": 5359,
+          "normalized": {
+            "scorePerFile": 0.6689655172413794,
+            "scorePerKloc": 1.1902023037163147,
+            "scorePerFunction": 0.01448031349132301,
+            "findingsPerFile": 0.15517241379310345,
+            "findingsPerKloc": 0.27607785395481527,
+            "findingsPerFunction": 0.003358835603657399
+          }
+        },
+        "blended": {
+          "vsCurrentCohort": 0.49808516390670743,
+          "vsPinnedBaseline": 0.9599626250691204
+        },
+        "ruleCounts": {
+          "defensive.error-swallowing": 8,
+          "structure.pass-through-wrappers": 5,
+          "defensive.empty-catch": 3,
+          "defensive.error-obscuring": 2
+        }
+      },
       "highest": {
-        "periodStart": "2026-12-07",
-        "recordedAt": "2026-12-07T12:04:57.156Z",
+        "periodStart": "2026-12-14",
+        "recordedAt": "2026-12-14T12:05:55.312Z",
         "defaultBranch": "canary",
         "ref": "890a332ed9c35ed87343647d3ec6611b8045b157",
         "blendedVsPinnedBaseline": 0.9599626250691204
@@ -8710,10 +8846,18 @@
           "blendedVsPinnedBaseline": 0.9599626250691204,
           "repoScore": 77.60000000000001,
           "findingCount": 18
+        },
+        {
+          "periodStart": "2026-12-14",
+          "recordedAt": "2026-12-14T12:05:55.312Z",
+          "blendedVsCurrentCohort": 0.49808516390670743,
+          "blendedVsPinnedBaseline": 0.9599626250691204,
+          "repoScore": 77.60000000000001,
+          "findingCount": 18
         }
       ],
       "deltaFromFirst": {
-        "blendedVsCurrentCohort": 0.10477704598176624,
+        "blendedVsCurrentCohort": 0.10477704598176635,
         "blendedVsPinnedBaseline": 0.5492807645086104,
         "repoScore": 4.5,
         "findingCount": 0,
@@ -8728,7 +8872,7 @@
         "findingsPerFunction": -0.000003136753458775777
       },
       "deltaFromPrevious": {
-        "blendedVsCurrentCohort": -1.1102230246251565e-16,
+        "blendedVsCurrentCohort": 1.1102230246251565e-16,
         "blendedVsPinnedBaseline": 0,
         "repoScore": 0,
         "findingCount": 0,
