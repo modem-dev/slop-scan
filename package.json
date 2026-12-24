@@ -9,13 +9,13 @@
     "static-analysis",
     "typescript"
   ],
-  "homepage": "https://github.com/benvinegar/slop-scan#readme",
+  "homepage": "https://github.com/modem-dev/slop-scan#readme",
   "bugs": {
-    "url": "https://github.com/benvinegar/slop-scan/issues"
+    "url": "https://github.com/modem-dev/slop-scan/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/benvinegar/slop-scan.git"
+    "url": "git+https://github.com/modem-dev/slop-scan.git"
   },
   "bin": {
     "slop-scan": "bin/slop-scan.js"
