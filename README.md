@@ -287,15 +287,15 @@ Issues and pull requests are welcome.
 
 For local development, validation, and benchmark reproduction, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Sponsor
+## Made by Modem
 
-Sponsored by [Modem](https://modem.dev?utm_source=github&utm_medium=oss&utm_campaign=oss_slop_scan&utm_content=readme_footer).
+slop-scan is an open source project from [Modem](https://modem.ai?utm_source=github&utm_medium=oss&utm_campaign=oss_slop_scan&utm_content=readme_footer), a tool that helps software teams find, fix, and follow up on customer concerns.
 
-<a href="https://modem.dev?utm_source=github&utm_medium=oss&utm_campaign=oss_slop_scan&utm_content=readme_footer">
+<a href="https://modem.ai?utm_source=github&utm_medium=oss&utm_campaign=oss_slop_scan&utm_content=readme_footer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://modem.dev/images/logo/svg/modem-combined-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://modem.dev/images/logo/svg/modem-combined-black.svg">
-    <img src="https://modem.dev/images/logo/svg/modem-combined-black.svg" alt="Modem" width="220">
+    <source media="(prefers-color-scheme: dark)" srcset="https://modem.ai/images/logo/svg/modem-combined-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://modem.ai/images/logo/svg/modem-combined-black.svg">
+    <img src="https://modem.ai/images/logo/svg/modem-combined-black.svg" alt="Modem" width="220">
   </picture>
 </a>
 
