@@ -1,6 +1,6 @@
 # Rolling benchmark history: Known AI repos vs older solid OSS repos
 
-Latest update: 2026-12-21
+Latest update: 2026-12-28
 History dir: `benchmarks/history/known-ai-vs-solid-oss/`
 Pinned baseline snapshot: `benchmarks/results/known-ai-vs-solid-oss.json` (2026-04-26)
 Pinned baseline analyzer version: 0.3.0
@@ -23,42 +23,42 @@ bun run benchmark:history --recorded-at 2026-04-06T12:00:00Z
 
 ## Latest analyzer revisions
 
-- `0.4.0` @ `0364ec5` — 18 latest repo snapshots
+- `0.4.0` @ `ee7935c` — 18 latest repo snapshots
 
 ## Latest cohort medians
 
 | Cohort | Repo count | Median current blended | Median score/file | Median findings/file |
 |---|---:|---:|---:|---:|
-| explicit-ai | 9 | **3.71** | 1.27 | 0.33 |
+| explicit-ai | 9 | **3.78** | 1.27 | 0.33 |
 | mature-oss | 9 | **1.00** | 0.20 | 0.07 |
 
 ## AI cohort latest standings
 
 | Repo | Points | Trend (pinned) | Latest ref | Current blended | Latest pinned | Highest pinned | Δ prev (pinned) | Δ first (pinned) | Score/file | Findings/file |
 |---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| [redwoodjs/agent-ci](https://github.com/redwoodjs/agent-ci) | 40 | ▅▅▅▅▅▅▅▅ | `main@c8597bb` | **4.67** | **9.01** | **9.62** | 0.00 | +5.10 | 1.33 | 0.40 |
-| [jiayun/DevWorkbench](https://github.com/jiayun/DevWorkbench) | 40 | ▅▅▅▅▅▅▅▅ | `main@27f0d1a` | **4.66** | **8.99** | **8.99** | 0.00 | +5.59 | 1.26 | 0.47 |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 40 | ▅▄▄▂▁▂▇█ | `main@da01dfc` | **3.95** | **7.62** | **7.82** | +0.01 | +4.69 | 1.31 | 0.34 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 40 | █▆▅▄▁▂▃▃ | `main@6c7cbe3` | **3.81** | **7.34** | **11.92** | +0.01 | +0.97 | 1.35 | 0.40 |
-| [emdash-cms/emdash](https://github.com/emdash-cms/emdash) | 38 | ▂▂▁▂▂▃▃█ | `main@43af837` | **3.61** | **6.95** | **6.95** | +0.19 | +4.77 | 1.28 | 0.33 |
-| [modem-dev/hunk](https://github.com/modem-dev/hunk) | 40 | ▁▁▇▇▇▇██ | `main@5547a0c` | **2.03** | **3.91** | **3.91** | 0.00 | +3.11 | 0.58 | 0.21 |
-| [cloudflare/vinext](https://github.com/cloudflare/vinext) | 40 | █▇▇▆▃▃▃▁ | `main@f51bb36` | **1.71** | **3.30** | **4.11** | -0.07 | +1.31 | 0.37 | 0.10 |
-| [FullAgent/fulling](https://github.com/FullAgent/fulling) | 40 | ▅▅▅▅▅▅▅▅ | `main@f48efce` | **1.37** | **2.64** | **10.28** | 0.00 | +0.48 | 0.20 | 0.05 |
-| [robinebers/openusage](https://github.com/robinebers/openusage) | 40 | n/a | `main@1644139` | **n/a** | **n/a** | **6.56** | n/a | n/a | n/a | n/a |
+| [redwoodjs/agent-ci](https://github.com/redwoodjs/agent-ci) | 41 | ▅▅▅▅▅▅▅▅ | `main@c8597bb` | **4.70** | **9.01** | **9.62** | 0.00 | +5.10 | 1.33 | 0.40 |
+| [jiayun/DevWorkbench](https://github.com/jiayun/DevWorkbench) | 41 | ▅▅▅▅▅▅▅▅ | `main@27f0d1a` | **4.69** | **8.99** | **8.99** | 0.00 | +5.59 | 1.26 | 0.47 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 41 | ▄▄▂▁▂▇██ | `main@0866a23` | **3.98** | **7.62** | **7.82** | +0.00 | +4.69 | 1.32 | 0.34 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 41 | ▇▆▅▁▂▄▄█ | `main@a6c82ef` | **3.94** | **7.55** | **11.92** | +0.21 | +1.18 | 1.35 | 0.41 |
+| [emdash-cms/emdash](https://github.com/emdash-cms/emdash) | 39 | ▂▁▂▂▃▃██ | `main@ac0af6d` | **3.62** | **6.95** | **6.95** | 0.00 | +4.77 | 1.28 | 0.33 |
+| [modem-dev/hunk](https://github.com/modem-dev/hunk) | 41 | ▁▇▇▇▇███ | `main@e1a3682` | **2.03** | **3.90** | **3.91** | -0.02 | +3.10 | 0.58 | 0.20 |
+| [cloudflare/vinext](https://github.com/cloudflare/vinext) | 41 | ██▆▄▃▃▂▁ | `main@6d6e74f` | **1.71** | **3.27** | **4.11** | -0.03 | +1.28 | 0.36 | 0.10 |
+| [FullAgent/fulling](https://github.com/FullAgent/fulling) | 41 | ▅▅▅▅▅▅▅▅ | `main@f48efce` | **1.38** | **2.64** | **10.28** | 0.00 | +0.48 | 0.20 | 0.05 |
+| [robinebers/openusage](https://github.com/robinebers/openusage) | 41 | n/a | `main@0fe6620` | **n/a** | **n/a** | **6.56** | n/a | n/a | n/a | n/a |
 
 ## Mature OSS cohort latest standings
 
 | Repo | Points | Trend (pinned) | Latest ref | Current blended | Latest pinned | Highest pinned | Δ prev (pinned) | Δ first (pinned) | Score/file | Findings/file |
 |---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| [umami-software/umami](https://github.com/umami-software/umami) | 40 | ▁▁▆▆▆███ | `master@71b7be5` | **1.67** | **3.22** | **3.22** | 0.00 | +2.17 | 0.36 | 0.10 |
-| [vitejs/vite](https://github.com/vitejs/vite) | 40 | ▁▁▄▅▅▅▆█ | `main@52ae00d` | **1.24** | **2.39** | **2.39** | +0.09 | +0.87 | 0.19 | 0.06 |
-| [withastro/astro](https://github.com/withastro/astro) | 40 | █▇▅▄▃▃▁▄ | `main@a41bed2` | **1.24** | **2.39** | **2.49** | +0.03 | +0.84 | 0.20 | 0.07 |
-| [mikaelbr/node-notifier](https://github.com/mikaelbr/node-notifier) | 40 | ▅▅▅▅▅▅▅▅ | `master@03e8e66` | **1.21** | **2.34** | **2.68** | 0.00 | +1.93 | 0.22 | 0.11 |
-| [pmndrs/zustand](https://github.com/pmndrs/zustand) | 40 | ▁███████ | `main@e76346b` | **1.00** | **1.93** | **1.93** | 0.00 | +0.54 | 0.29 | 0.12 |
-| [payloadcms/payload](https://github.com/payloadcms/payload) | 40 | ▁▃▅█▆▇██ | `main@c3bb921` | **0.90** | **1.74** | **1.74** | +0.01 | +0.42 | 0.16 | 0.05 |
-| [egoist/tsup](https://github.com/egoist/tsup) | 40 | ▅▅▅▅▅▅▅▅ | `main@198479b` | **0.79** | **1.52** | **1.52** | 0.00 | +0.60 | 0.15 | 0.06 |
-| [sindresorhus/execa](https://github.com/sindresorhus/execa) | 40 | ███▁▁▁▁▁ | `main@6f856d5` | **0.68** | **1.31** | **1.31** | 0.00 | +0.42 | 0.12 | 0.03 |
-| [vercel/hyper](https://github.com/vercel/hyper) | 40 | ▁███████ | `canary@890a332` | **0.50** | **0.96** | **0.96** | 0.00 | +0.55 | 0.67 | 0.16 |
+| [umami-software/umami](https://github.com/umami-software/umami) | 41 | ▁▆▆▆████ | `master@71b7be5` | **1.68** | **3.22** | **3.22** | 0.00 | +2.17 | 0.36 | 0.10 |
+| [withastro/astro](https://github.com/withastro/astro) | 41 | █▅▄▄▃▁▄▄ | `main@828cedf` | **1.25** | **2.39** | **2.49** | 0.00 | +0.84 | 0.20 | 0.07 |
+| [vitejs/vite](https://github.com/vitejs/vite) | 41 | ▁▄▅▅▅▆█▇ | `main@744c1c3` | **1.23** | **2.35** | **2.39** | -0.04 | +0.83 | 0.18 | 0.06 |
+| [mikaelbr/node-notifier](https://github.com/mikaelbr/node-notifier) | 41 | ▅▅▅▅▅▅▅▅ | `master@03e8e66` | **1.22** | **2.34** | **2.68** | 0.00 | +1.93 | 0.22 | 0.11 |
+| [pmndrs/zustand](https://github.com/pmndrs/zustand) | 41 | ███████▁ | `main@6fd8b39` | **1.00** | **1.92** | **1.93** | -0.01 | +0.53 | 0.29 | 0.12 |
+| [payloadcms/payload](https://github.com/payloadcms/payload) | 41 | ▁▄█▆▇███ | `main@e2ef403` | **0.91** | **1.74** | **1.74** | 0.00 | +0.42 | 0.16 | 0.05 |
+| [egoist/tsup](https://github.com/egoist/tsup) | 41 | ▅▅▅▅▅▅▅▅ | `main@198479b` | **0.79** | **1.52** | **1.52** | 0.00 | +0.60 | 0.15 | 0.06 |
+| [sindresorhus/execa](https://github.com/sindresorhus/execa) | 41 | ██▁▁▁▁▁▁ | `main@6f856d5` | **0.68** | **1.31** | **1.31** | 0.00 | +0.42 | 0.12 | 0.03 |
+| [vercel/hyper](https://github.com/vercel/hyper) | 41 | ▅▅▅▅▅▅▅▅ | `canary@890a332` | **0.50** | **0.96** | **0.96** | 0.00 | +0.55 | 0.67 | 0.16 |
 
 ## Table legend
 
@@ -70,15 +70,16 @@ bun run benchmark:history --recorded-at 2026-04-06T12:00:00Z
 
 ## Biggest increases vs previous week
 
-- [emdash-cms/emdash](https://github.com/emdash-cms/emdash) — +0.19 vs previous week (pinned blended)
-- [vitejs/vite](https://github.com/vitejs/vite) — +0.09 vs previous week (pinned blended)
-- [withastro/astro](https://github.com/withastro/astro) — +0.03 vs previous week (pinned blended)
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) — +0.01 vs previous week (pinned blended)
-- [garrytan/gstack](https://github.com/garrytan/gstack) — +0.01 vs previous week (pinned blended)
+- [garrytan/gstack](https://github.com/garrytan/gstack) — +0.21 vs previous week (pinned blended)
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — +0.00 vs previous week (pinned blended)
 
 ## Biggest decreases vs previous week
 
-- [cloudflare/vinext](https://github.com/cloudflare/vinext) — -0.07 vs previous week (pinned blended)
+- [vitejs/vite](https://github.com/vitejs/vite) — -0.04 vs previous week (pinned blended)
+- [cloudflare/vinext](https://github.com/cloudflare/vinext) — -0.03 vs previous week (pinned blended)
+- [modem-dev/hunk](https://github.com/modem-dev/hunk) — -0.02 vs previous week (pinned blended)
+- [pmndrs/zustand](https://github.com/pmndrs/zustand) — -0.01 vs previous week (pinned blended)
+- [emdash-cms/emdash](https://github.com/emdash-cms/emdash) — 0.00 vs previous week (pinned blended)
 
 ## Notes
 
